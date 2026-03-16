@@ -16,7 +16,8 @@
     <th>Name</th>
     <th>Actions</th>
 </tr>
-
+<a href="/login-demo">Demo Login</a>
+<a href="/logout-demo">Demo Logout</a>
 @foreach($recipes as $recipe)
 <tr>
     <td>{{ $recipe->name }}</td>
